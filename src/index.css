@@ -1,0 +1,22 @@
+/* Minimal styling for Showcase - components should be emphasized, not the UI */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #111;
+  background-color: #fff;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Minimal reset - components in Shadow DOM are isolated */
+button {
+  font-family: inherit;
+}
